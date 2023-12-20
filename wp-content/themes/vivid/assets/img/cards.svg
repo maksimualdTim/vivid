@@ -1,0 +1,9 @@
+<svg width="298" height="225" viewBox="0 0 298 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="298" height="225" rx="30" fill="#D83438"/>
+<mask id="mask0_360_19" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="298" height="225">
+<rect width="298" height="225" rx="30" fill="#D83438"/>
+</mask>
+<g mask="url(#mask0_360_19)">
+<circle cx="291.5" cy="-10.5" r="145.5" fill="white" fill-opacity="0.1"/>
+</g>
+</svg>

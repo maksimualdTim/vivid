@@ -1,0 +1,796 @@
+@media(max-width: 1500px) {
+    .arrow_next {
+        right: -10px;
+    }
+
+    .arrow_prev {
+        left: -30px;
+        z-index: 10;
+    }
+}
+
+@media(max-width: 1450px) {
+    nav li a {
+        font-size: 16px;
+    }
+
+    nav ul li {
+        margin: 0 5px;
+        position: relative;
+    }
+
+    nav {
+        width: 90%;
+    }
+
+    .nav_contacts {
+        margin-right: -10px;
+    }
+
+        
+    .header_details_wrapper {
+        width: 40%;
+    }
+}
+
+@media (max-width: 1400px) {
+    .catalog_card__img {
+        width: 180px;
+    }
+}
+
+@media(max-width: 1350px) {
+
+    .about_us__img {
+        height: 265px;
+        left: -90px;
+    }
+
+    .contacts_column1 {
+        padding-right: 30px;
+    }
+
+    .advantage_column {
+        width: 340px;
+    }
+
+    .clients_logos {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .catalog_banner__bg {
+        right: -130px;
+    }
+
+    .product_view__slider_item {
+        height: 370px !important;
+    }
+    
+}
+
+
+@media (max-width: 1250px) {
+    .header_details_wrapper {
+        width: 40%;
+    }
+
+    .catalog_banner__bg {
+        right: -480px;
+        height: 100%;
+    }
+
+    .clients_desc p {
+        padding-right: 30px;
+    }
+
+    .about_us__img {
+        height: 265px;
+        left: -131px;
+        bottom: -46px;
+        transform: scale(0.7);
+    }
+
+    .advantage_column {
+        width: 300px;
+    }
+
+    .catalog_banner {
+        flex-direction: column;
+    }
+
+    .catalog_banner {
+        align-items: flex-start;
+    }
+
+    .catalog_banner_btn {
+        margin-top: 40px;
+    }
+
+    .footer_credits__column2 {
+        padding: 0 30px;
+    }
+
+    .catalog_cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .products_cards {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .product_view__slider_item {
+        height: 335px !important;
+    }
+
+}
+
+@media(max-width: 1170px) {
+    nav li a {
+        font-size: 16px;
+    }
+
+    .nav_logo img {
+        max-width: 110px;
+    }
+
+    nav ul li {
+        margin: 0 0px;
+    }
+
+    .header_container {
+        flex-direction: column;
+        height: 1000px;
+    }
+
+    .header_details_wrapper {
+        width: 43%;
+        flex-direction: row-reverse;
+        margin-top: 50px;
+        padding-left: 85px;
+    }
+
+    .header_detail {
+        padding: 17px 24px;
+    }
+
+    .clients_desc p {
+        padding-right: 40px;
+    }
+
+    .about_us__desc_columns {
+        flex-direction: column;
+    }
+
+    .about_us__desc_column2 {
+        margin-top: 30px;
+    }
+
+    .about_us__desc_column2::before {
+        display: none;
+    }
+
+    .about_us__desc_column1 {
+        width: 100%;
+    }
+
+    .about_us__end .logo img {
+        margin-right: 40px;
+    }
+
+    .product_view__slider_item {
+        height: 310px !important;
+    }
+}
+
+@media(max-width:1100px) {
+    .advantage_column {
+        width: 100%;
+    }
+
+    nav li a {
+        font-size: 15px;
+    }
+
+    .advantage_column:last-child {
+        margin-top: 50px;
+    }
+
+    .footer_credits {
+        flex-direction: column;
+    }
+
+    .footer_rights_desc {
+        margin: 20px 0;
+    }
+
+    .footer_credits__column2 {
+        width: 100%;
+        padding: 0;
+    }
+
+    .footer_credits__logo img {
+        display: block;
+        margin: 0 auto;
+    }
+
+    .contacts {
+        flex-direction: column;
+    }
+
+    .contact_form__wrapper {
+        margin-top: 60px;
+        max-width: 100%;
+    }
+
+    .contact_form input, .contact_form textarea {
+        width: 93%;
+    }
+
+    .catalog_banner_btn {
+        margin-top: 120px;
+    }
+
+    .catalog_banner__bg {
+        display: none;
+    }
+
+    .catalog_banner__bg_mobile {
+        display: block !important;
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 45%;
+    }
+
+    .sub-catalog_card__image {
+        height: 200px;
+    }
+
+    .product_view {
+        flex-direction: column;
+    }
+
+    .product_view__slider_wrapper {
+        width: 100%;
+    }
+
+    .product_view__desc {
+        margin-top: 40px;
+    }
+
+    .product_view__desc {
+        padding-left: 0px;
+    }
+
+    .slick-next {
+        right: 50px !important;
+    }
+    
+}
+
+@media(max-width: 1000px) {
+    nav {
+        display: none;
+    }
+
+    .mobile_burger_wrapper {
+        display: block;
+    }
+
+    .about_us__img {
+        display: none;
+    }
+
+    .about_us__details {
+        margin: 0;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .about_us__sertification {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .about_us__sertification_desc {
+        max-width: 100%;
+        margin: 20px 0;
+    }
+
+    .about_us__end {
+        flex-direction: column;
+        align-items: flex-end;
+    }
+
+    .logo {
+        margin-top: 60px;
+    }
+
+    .about_us__btn {
+        margin-top: 60px;
+    }
+    
+    .about_us__end .logo img {
+        margin-right: 0;
+    }
+
+    .about_us__img_mobile {
+        display: block;
+    }
+
+    .clients_logos {
+        grid-template-columns: repeat(4, auto);
+    }
+
+    .catalog_cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .products_cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product_bread_crumbs {
+        margin-top: 0px;
+        padding-top: 70px;
+    }
+
+    .bread_crumbs a {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 950px) {
+    .advantages_columns {
+        flex-wrap: nowrap;
+        flex-direction: column;
+    }
+    
+    .advantages_desc__img {
+        display: none;
+    }
+
+    .advantage_column:nth-child(2) {
+        margin-top: 50px;
+    }
+
+    .advantage_column {
+        max-width: 100%;
+    }
+
+    .submittion_img {
+        display: none;
+    }
+
+    .clients_img {
+        display: none;
+    }
+
+    .clients_desc p {
+        padding: 0;
+    }
+
+}
+
+@media (max-width: 870px) {
+    .wrapper_padding {
+        padding: 40px 45px 50px 45px;
+    }
+
+    .header_desc {
+        padding: 260px 0 0 45px;
+    }
+
+    .header_details_wrapper {
+        padding-left: 45px;
+    }
+
+    .footer {
+        flex-direction: column-reverse;
+    }
+
+    .footer_nav {
+        margin-top: 50px;
+    }
+
+    .slider_content {
+        padding-top: 0;
+    }
+
+    .slick-slide img {
+        max-width: 100%;
+    }
+
+    .page_title {
+        padding-top: 170px !important;
+    }
+
+    .advantages_about__wrapper {
+        padding-top: 0 !important;
+    }
+
+    .catalog_wrapper {
+        padding-top: 0px !important;
+    }
+
+    .sub-catalog_wrapper {
+        padding-top: 0px;
+    }
+}
+
+@media(max-width:720px) {
+    .arrow_next__partners, .arrow_prev__partners {
+        display: none !important;
+    }
+
+    .header_desc {
+        padding: 200px 0 0 20px;
+    }
+
+    .wrapper_padding {
+        padding: 40px 20px 30px 20px;
+    }
+
+    .header_desc h1 {
+        font-size: 36px;
+        line-height: 55px;
+    }
+
+    .clients_logos {
+        grid-template-columns: repeat(2, auto);
+    }
+
+    .header_desc__subtitle {
+        font-size: 16px;
+        max-width: 100%;
+        line-height: 24px;
+    }
+
+    .header_details_wrapper {
+        padding-left: 0px;
+    }
+
+    .header_detail {
+        font-size: 14px;
+        padding: 17px 10px;
+        margin-right: 0;
+    }
+
+    .detail_img img {
+        max-width: 35px;
+    }
+
+    .detail_img {
+        margin-right: 22px;
+        margin-left: 14px;
+    }
+
+    .year_number {
+        color: #FFF;
+        font-size: 45px;
+        line-height: 1;
+        margin-left: 15px;
+    }
+
+    .other_detail_1 {
+        margin-bottom: 15px;
+    }
+
+    .submittion_desc h2 {
+        font-size: 34px;
+    }
+
+    .submittion_desc p, .contacts_desc{
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .header_container {
+        height: 800px;
+    }
+
+    .about_us__title h2, .advantages_desc__text h2, .clients_desc h2, .contacts_column h2   {
+        font-size: 34px;
+    }
+    
+    .about_us__desc, .advantages_desc__text p, .catalog_banner__subtitle, .clients_desc p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .about_us__details_wrapper {
+        height: 375px;
+    }
+
+    .about_us__details {
+        overflow: hidden;
+    }
+
+    .about_us__details:before {
+        content: "";
+        width: 300px;
+        height: 300px;
+        background-color: #ED3237;
+        position: absolute;
+        top: -128px;
+        right: -98px;
+        border-radius: 100%;
+    }
+
+    .catalog_banner__supertitle {
+        font-size: 14px;
+    }
+
+    .catalog_banner__title {
+        font-size: 30px;
+    }
+
+    .catalog_banner_btn a {
+        font-size: 16px;
+    }
+
+    .partners h2 {
+        font-size: 23px;
+        margin-top: -30px;
+    }
+
+    .contact_form input, .contact_form textarea {
+        width: 91%;
+    }
+
+    .footer_credits__logo {
+        margin-top: 30px;
+    }
+
+    .sub-catalog_cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .sub-catalog_wrapper {
+        padding-top: 0px !important;
+    }
+}
+
+@media(max-width: 580px) {
+    .slick-initialized .slick-slide {
+        margin-right: 10px;
+        margin-left: 10px;
+    }
+
+    .arrow_prev {
+        left: -20px;
+    }
+
+    .arrow_next {
+        right: -20px;
+    }
+
+    .catalog_banner__bg_mobile {
+        width: 75%;
+    }
+
+    .contact_form__wrapper {
+        padding: 30px;
+    }
+
+    .contact_form input, .contact_form textarea {
+        width: 85%;
+    }
+
+    .circle_anim img {
+        display: none;
+    }
+
+    .page_title p {
+        font-size: 18px;
+    }
+
+    .page_title h1 {
+        font-size: 28px;
+    }
+
+    .catalog_cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .page_title__img {
+        display: none;
+    }
+
+    .catalog_card__title {
+        margin-top: 10px;
+    }
+
+    .products_cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .products_cards__item {
+        max-width: 420px;
+        margin: 0 auto 20px auto;
+    }
+
+    .products {
+        padding-top: 0px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about_us__img_mobile {
+        width: 60%;
+    }
+
+    .about_us__details:before {
+        right: -145px;
+    }
+
+    .footer_credits {
+        margin-bottom: 0px !important;
+    }
+
+    .contacts_column1 {
+        padding-right: 0px;
+    }
+
+    .contact_form__agr {
+        max-width: 100%;
+    }
+
+    .about_us__description h2 {
+        font-size: 20px;
+    }
+
+    .about_us__description p {
+        font-size: 16px;
+    }
+
+    .slide_btn2 {
+        display: none;
+    }
+
+    .slide_btn {
+        width: 100%;
+    }
+
+    .product_view__slider_item {
+        height: 270px !important;
+    }
+
+    .product_view {
+        padding-top: 0;
+    }
+
+    .bread_crumbs img {
+        padding-top: 5px;
+    }
+
+    .product_view__slider_preview {
+        margin-top: 10px;
+    }
+    
+    .product_view__get_btn {
+        padding: 15px 70px;
+    }
+
+    .product_view__short_desc {
+        font-size: 15px;
+    }
+
+    .product_view__desc h1 {
+        font-size: 23px;
+    }
+
+    .product_view__short_desc {
+        margin-bottom: 40px;
+    }
+
+    .clients_about_wrapper {
+        padding-top: 0px;
+    }
+}
+
+@media (max-width: 440px) {
+    .about_us__details_wrapper {
+        height: 410px;
+    }
+
+    .contact_form p:after {
+        top: 5px;
+    }
+
+    .footer_credits__column1 {
+        width: 100%;
+    }
+
+    .footer_rights {
+        margin-bottom: 20px;
+    }
+
+    .contact_form input, .contact_form textarea {
+        width: 84%;
+    }
+
+    .header_container {
+        background-position: 38% center;
+    }
+
+    .slider_catalog__btn {
+        margin-left: -10px;
+    }
+
+    .catalog_banner__wrapper {
+        border-radius: 30px;
+    }
+
+    .header_detail {
+        padding: 17px 8px;
+    }
+
+    .header_desc__subtitle {
+        padding-right: 20px;
+    }
+
+    .product_view__slider_item {
+        height: 240px !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .header_details_wrapper {
+        flex-direction: column;
+        padding-left: 30px;
+    }
+
+    .header_container {
+        height: 900px;
+    }
+
+    .product_view__slider_item {
+        height: 215px !important;
+    }
+
+    .product_view {
+        padding-top: 0px;
+    }
+}
+
+@media (max-width: 390px) {
+    .header_desc h1 {
+        font-size: 30px;
+        line-height: 48px;
+    }
+
+    .header_details_wrapper {
+        width: 164px;
+    }
+
+    .about_us__details:before {
+        right: -200px;
+    }
+
+    .contact_form p:after {
+        display: none;
+    }
+
+    .contact_form input, .contact_form textarea {
+        width: 80%;
+    }
+
+    .client_logo {
+        width: 100%;
+        min-width: 100px;
+
+    }
+}
+
+@media (max-height: 620px) {
+    .mobile_menu__wrapper {
+        overflow-y: scroll;
+    }
+
+    .hidden {
+        top: -150% !important;
+    }
+}
