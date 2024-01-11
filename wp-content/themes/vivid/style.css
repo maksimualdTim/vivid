@@ -161,7 +161,6 @@ nav ul li {
 .mobile_burger::before {
   content: "";
   position: absolute;
-  background: url(../img/burger.svg);
   width: 38px;
   height: 38px;
   top: 18px;
@@ -296,7 +295,6 @@ Main Page
     height: 730px;
     border-radius: 0px 0px 40px 40px;
     background-color: #616161;
-    background: url('../img//header_bg.jpg');
     background-repeat: no-repeat;
     background-position: center center;
     background-size: cover;
@@ -476,8 +474,11 @@ Main Page
     background: url(../img/cards.svg);
     background-size: cover;
     border-radius: 30px;
-    margin-top: -30px;
-
+    margin-top: -50px;
+	height: 215px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
 }
 
 .slide_supertitle {
@@ -914,6 +915,10 @@ Main Page
   font-size: 18px;
   font-weight: 400;
   max-width: 865px;
+  margin-bottom: 20px;
+}
+.clients_desc p:last-child {
+	margin-bottom: 0;
 }
 
 .clients_logos {
@@ -1202,7 +1207,6 @@ About Us Page
 
 /* About Us Title */
 .about_page__bg_img {
-  background-image: url('../img/About\ us\ bg.png');
   background-size: cover;
   border-radius: 0 0 40px 40px;
   background-position: center;
@@ -1254,12 +1258,17 @@ About Us Page
   color: #ED3237;
   font-size: 23px;
   font-weight: 600;
+  margin-top: 60px;
 }
 
 .about_us__description p {
   color: #616161;
   font-size: 18px;
   line-height: 30px;
+  margin-bottom: 20px;
+}
+.about_us__description p:last-child {
+	margin-bottom: 0;
 }
 
 .advantages_about__wrapper {
@@ -1285,7 +1294,6 @@ Catalog Page
 */
 
 .catalog_page__bg_img {
-  background-image: url(../img/Catalog_bg.png);
   background-size: cover;
   border-radius: 0 0 40px 40px;
   background-position: center;
@@ -1303,7 +1311,8 @@ Catalog Page
   align-items: flex-start;
 }
 
-.bread_crumbs a {
+.bread_crumbs a,
+.bread_crumbs span {
   color: #8B8B8B;
   font-size: 16px;
 }
@@ -1327,22 +1336,6 @@ Catalog Page
   background-repeat: no-repeat;
   transform: scale(0.96);
   transition: 0.3s;
-}
-
-.catalog_card__img_1 {
-  background-image: url('../img/catalog_1.png');
-}
-
-.catalog_card__img_2 {
-  background-image: url('../img/catalog_2.png');
-}
-
-.catalog_card__img_3 {
-  background-image: url('../img/catalog_3.png');
-}
-
-.catalog_card__img_4 {
-  background-image: url('../img/catalog_4.png');
 }
 
 .catalog_card {
@@ -1395,14 +1388,6 @@ Sub-Catalog Page
 ------------------------------
 
 */
-
-.sub-catalog_card__image1 {
-    background-image: url('../img/sub-catalog_1.png');
-}
-
-.sub-catalog_card__image2 {
-  background-image: url('../img/sub-catalog_2.png');
-}
 
 .sub-catalog_card__image {
   background-size: cover;
@@ -1489,7 +1474,6 @@ Product Card Page
 }
 
 .product_view__slider_item {
-  background-image: url('../img/Product\ Main\ 1.jpg');
   background-size: contain;
   width: 620px;
   height: 400px !important;
@@ -1499,7 +1483,6 @@ Product Card Page
 }
 
 .slider__preview_item {
-  background-image: url('../img/Product\ Main\ 1.jpg');
   background-size: contain;
   width: 50px;
   height: 50px !important;
@@ -1510,6 +1493,19 @@ Product Card Page
 .product_view__slider_preview {
   margin-top: 13px;
   margin-right: 10px;
+}
+.product_arrow_next,
+.product_arrow_prev {
+	position: absolute;
+	right: 8%;
+	top: 50%;
+	z-index: 10;
+	transform: translateY(-50%);
+	cursor: pointer;
+}
+.product_arrow_prev {
+	right: 0;
+	left: 4%;
 }
 
 .slider__preview_item {
@@ -1560,14 +1556,23 @@ Product Card Page
   background-color: transparent;
   color: #ED3237;
 }
-
-.product_view__full_desc h3 {
+.product_view__full_desc {
+  	color: rgba(69, 69, 69, 0.80);
+	font-size: 16px;
+}
+.product_view__full_desc h1,
+.product_view__full_desc h2,
+.product_view__full_desc h3,
+.product_view__full_desc h4,
+.product_view__full_desc h5,
+.product_view__full_desc h6 {
   color: rgba(69, 69, 69, 0.80);
   font-size: 16px;
   font-weight: 600;
   line-height: 25px;
   display: inline-block;
   margin: 20px 0;
+  display: block;
 }
 
 .product_view__full_desc p {

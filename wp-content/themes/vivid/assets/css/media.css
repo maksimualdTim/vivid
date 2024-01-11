@@ -337,7 +337,8 @@
         padding-top: 70px;
     }
 
-    .bread_crumbs a {
+    .bread_crumbs a,
+    .bread_crumbs span {
         font-size: 14px;
     }
 }

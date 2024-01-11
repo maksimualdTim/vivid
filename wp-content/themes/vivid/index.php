@@ -12,20 +12,21 @@ $certificates = get_posts([
     'numberposts' => -1
 ]);
 
-$clients = get_posts([
-    'post_type' => 'our_clients',
-    'numberposts' => -1
-]);
+$mainBanner = get_post(1);
+
+$advantagesPost = get_post(83);
+
+$clientsPost = get_post(88);
 ?>
     <!-- Header Main Content-->
     <div class="mw_container">
-        <div class="header_container">
+        <div class="header_container" style="background-image: url(<?=get_the_post_thumbnail_url($mainBanner->ID)?>);">
             <div class="header_desc_wrapper">
                 <div class="header_desc">
                     <p class="supertitle">Для ценителей вкуса</p>
                     <h1>Мясная продукция<br><span>первоклассного</span><br>качества</h1>
                     <div class="header_desc__line"></div>
-                    <p class="header_desc__subtitle">Производство и переработка мясных полуфабрикатов, соотвествующих мировым стандартам.</p>
+                    <div class="header_desc__subtitle"><?=$mainBanner->post_content?></div>
                 </div>
             </div>
             <div class="header_details_wrapper">
@@ -40,13 +41,13 @@ $clients = get_posts([
                 <div class="other_details">
                     <div class="header_detail other_detail_1">
                         <div class="detail_img">
-                            <img src="img/delivery.svg" alt="delivery">
+                            <img src="<?=get_template_directory_uri()?>/assets/img/delivery.svg" alt="delivery">
                         </div>
                         <div>Быстрая<br>доставка</div>
                     </div>
                     <div class="header_detail other_detail_2">
                         <div class="detail_img">
-                            <img src="img/warranty.svg" alt="warramty">
+                            <img src="<?=get_template_directory_uri()?>/assets/img/warranty.svg" alt="warramty">
                         </div>
                         <div>Гарантия<br>качества</div>
                     </div>
@@ -73,23 +74,12 @@ $clients = get_posts([
         <div class="slider multiple-items">
         <?php foreach ($products as $product):?>
             <div class="slide">
-                <a href="<?=get_post_permalink($product)?>">
-                    <div class="slide_image" style="background-image: url('<?=get_the_post_thumbnail_url($product);?>');"></div>
-                    <div class="slide_desc" style="background-image: url('<?=get_template_directory_uri()?>/assets/img/cards.svg');">
-                        <p class="slide_supertitle">Продукт</p>
-                        <p class="slide_title"><?=$product->post_title?></p>
-                        <p class="slide_subtitle"><?=$product->post_excerpt?></p>
-                        <div class="slide_btns">
-                            <a class="slide_btn" href="">Заказать</a>
-                            <a class="slide_btn2" href=""><img src="<?=get_template_directory_uri()?>/assets/img/details_arrow.svg" alt=""></a>
-                        </div>
-                    </div>
-                </a>
+				<?php require 'templates/product_card.php';?>
             </div>
         <?php endforeach;?>
         </div>
         <div class="slider_catalog__btn">
-            <a href="">Перейти к полному каталогу →</a>
+            <a href="<?=get_page_link(60)?>">Перейти к полному каталогу →</a>
         </div>
     </div>
 
@@ -140,7 +130,7 @@ $clients = get_posts([
             </div>
             <div class="about_us__end">
                 <div class="logo"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="logo"></div>
-                <div class="about_us__btn"><a href=""> <span>o</span> Подробнее о нас</a></div>
+                <div class="about_us__btn"><a href="<?=get_page_link(75)?>"> <span>o</span> Подробнее о нас</a></div>
             </div>
         </div>
     </div>
@@ -154,29 +144,13 @@ $clients = get_posts([
             <div class="advantages_desc">
                 <div class="advantages_desc__text">
                     <h2>Наши <span class="red_text">преимущества</span></h2>
-                    <p>Мы активно внедряем новые технологии на нашем производстве: современные камеры шоковой заморозки, автоматизированные линии производства мясных полуфабрикатов позволяют нам гарантировать стабильно высокое качество нашей продукции.</p>
+                    <?=$advantagesPost->post_content?>
                 </div>
                 <div class="advantages_desc__img">
                     <img src="<?=get_template_directory_uri()?>/assets/img/advantages.png" alt="meat">
                 </div>
             </div>
-            <div class="advantages_columns">
-                <div class="advantage_column">
-                    <img src="<?=get_template_directory_uri()?>/assets/img/check.svg" alt="">
-                    <h3>Высшие стандарты безопасности</h3>
-                    <p>Мы строго придерживаемся международных стандартов безопасности пищевых продуктов, гарантируя вам продукцию, которую можно доверять.</p>
-                </div>
-                <div class="advantage_column">
-                    <img src="<?=get_template_directory_uri()?>/assets/img/production.svg" alt="">
-                    <h3>Собственное производство</h3>
-                    <p>Наше собственное производство позволяет нам контролировать каждый этап производства, обеспечивая стабильное качество.</p>
-                </div>
-                <div class="advantage_column">
-                    <img src="<?=get_template_directory_uri()?>/assets/img/halal.png" alt="">
-                    <h3>Халяль сертификация</h3>
-                    <p>Мы прошли успешную сертификацию по стандартам Халяль OIC/SMIIC-1:2019, что делает нашу продукцию доступной для всех, следящих за диетическими ограничениями.</p>
-                </div>
-            </div>
+			<?=do_shortcode("[advantages-cards]")?>
         </div>
     </div>
     <!-- Advantages block end -->
@@ -193,7 +167,7 @@ $clients = get_posts([
                 </div>
                 <div class="catalog_banner_btn">
                     <img src="<?=get_template_directory_uri()?>/assets/img/cart.svg" alt="">
-                    <a href="">Перейти в каталог</a>
+                    <a href="<?=get_page_link(60)?>">Перейти в каталог</a>
                 </div>
             </div>
             <img class="catalog_banner__bg" src="<?=get_template_directory_uri()?>/assets/img/Catalog Banner.png" alt="">
@@ -209,21 +183,11 @@ $clients = get_posts([
             <div class="clients">
                 <div class="clients_desc">
                     <h2>Наши <span class="red_text">клиенты</span></h2>
-                    <p>
-                        Мы ценим наших потребителей/клиентов и стремимся создавать продукцию, отвечающую их вкусам и пожеланиям. С каждым годом увеличивается число наших клиентов и соответственно объем выпускаемой нами продукции. 
-                        <br><br>
-                        В настоящее время нашими клиентами являются известные производители сетей быстрого питания (Fast Food), такие как: EVOS, WOK, MAXWAY, STREET 77, Belissimo pizza, FeedUp, SARIQ BOLA PIZZA.
-                    </p>
+					<?=$clientsPost->post_content?>
                 </div>
                 <div class="clients_img"><img src="<?=get_template_directory_uri()?>/assets/img/clients.png" alt=""></div>
             </div>
-            <div class="clients_logos">
-                <?php foreach($clients as $client):?>
-                    <div class="client_logo">
-                        <img src="<?=get_the_post_thumbnail_url($client)?>" alt="">
-                    </div>
-                <?php endforeach;?>
-            </div>
+			<?=do_shortcode('[clients-cards]')?>
         </div>
     </div>
     <!-- Clients block end -->

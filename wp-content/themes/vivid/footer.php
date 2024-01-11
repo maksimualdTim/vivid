@@ -1,5 +1,5 @@
 <!-- Contacts block -->
-<div class="mw_container">
+<div class="mw_container" id="contacts">
     <div class="contacts_wrapper">
         <div class="contacts wrapper_padding">
             <div class="contacts_column contacts_column1">
@@ -11,23 +11,34 @@
                 <div class="phone_number"><a href="tel:+998944124284">+998 (94) 412-42-84</a></div>
 
                 <div class="adress_title">Адрес</div>
-                <div class="adress_text">100096, Узбекистан, г. Ташкент, Олмазарский р-н, ул. Карасарай, 318.</div>
+                <div class="adress_text"><?=get_theme_mod('address_' . pll_current_language())?></div>
                 <div class="contacts_socials">
-                    <a href=""><img src="img/telegram.svg" alt=""></a>
-                    <a href=""><img src="img/Instagram.svg" alt=""></a>
-                    <a href=""><img src="img/whatsup.svg" alt=""></a>
+                	<?php
+                	   $telegram = get_theme_mod('telegram');
+                	   if(!empty($telegram)):
+                	?>
+                    	<a href="<?=$telegram?>"><img src="<?=get_template_directory_uri()?>/assets/img/telegram.svg" alt=""></a>
+                    <?php endif;?>
+                    <?php
+                        $instagram = get_theme_mod('instagram');
+                        if(!empty($instagram)):
+                    ?>
+                    	<a href="<?=$instagram?>"><img src="<?=get_template_directory_uri()?>/assets/img/Instagram.svg" alt=""></a>
+                    <?php endif;?>
+                    
+                   <!-- <a href=""><img src="<?=get_template_directory_uri()?>/assets/img/whatsup.svg" alt=""></a>-->
                 </div>
             </div>
             <div class="contacts_column contacts_column2">
                 <div class="contact_form__wrapper">
-                    <div class="contact_form">
+                    <form class="contact_form">
                         <p>Форма обратной связи</p>
                         <input placeholder="Ваше имя" type="text" id="name" name="name" required>
                         <input placeholder="Номер телефона" type="tel" id="phone" name="phone" required>
                         <textarea placeholder="Комментарий (не обязательно)" id="comment" name="comment" rows="4"></textarea>
                         <button type="submit">Оставить заявку</button>
                         <div class="contact_form__agr">Отправляя данную форму, вы соглашаетесь на обработку персональных данных.</div>
-                    </div>
+                    </form>
                 </div>
             </div>
         </div>
@@ -41,11 +52,11 @@
             <div class="footer_nav">
                 <p>Навигация</p>
                 <ul>
-                    <li><a href="">Главная</a></li>
-                    <li><a href="">О компании</a></li>
-                    <li><a href="">Преимущества</a></li>
-                    <li><a href="">Наши клиенты</a></li>
-                    <li><a href="">Продукты</a></li>
+                    <li><a href="<?=home_url()?>">Главная</a></li>
+                    <li><a href="<?=get_page_link(75)?>">О компании</a></li>
+                    <li><a href="<?php if(is_home()) echo '#advantages'; else echo home_url() . '#advantages';?>">Преимущества</a></li>
+                    <li><a href="<?php if(is_home()) echo '#clients'; else echo home_url() . '#clients';?>">Наши клиенты</a></li>
+                    <li><a href="<?=get_page_link(60)?>">Продукты</a></li>
                 </ul>
             </div>
             <div class="footer_location">
@@ -69,7 +80,7 @@
                 <p class="footer_rights_desc">За 5 летний период наша компания успела себя зарекомендовать, как надежный партнер с прозрачной деловой репутацией, клиентоориентированностью, гибкой ценовой политикой и отлаженным сервисом.</p>
             </div>
             <div class="footer_credits__logo">
-                <a href="icorp.uz/web" target="_blank"><img src="img/logo.png" alt=""></a>
+                <a href="<?=home_url()?>" target="_blank"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="logo"></a>
             </div>
         </div>
     </div>

@@ -11,22 +11,27 @@
     
 </head>
 <body id="body">
+<style>
+    .mobile_burger::before {
+        background: url('<?=get_template_directory_uri()?>/assets/img/burger.svg');
+    }
+</style>
     <!-- Header Nav-->
     <header class="mw_container">
       <nav>
         <ul>
           <li><a class="nav_active" href="<?=home_url()?>">Главная</a></li>
-          <li><a href="about.html">О компании</a></li>
-          <li><a href="#advantages">Преимущества</a></li>
+          <li><a href="<?=get_page_link(75)?>">О компании</a></li>
+          <li><a href="<?php if(is_home()) echo '#advantages'; else echo home_url() . '#advantages';?>">Преимущества</a></li>
         </ul>
         <div class="nav_logo">
-            <a href="index.html"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="logo"></a>
+            <a href="<?=home_url()?>"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="logo"></a>
         </div>
         <ul class="nav_right">
-          <li><a href="#clients">Наши клиенты</a></li>
-          <li><a href="category.html">Каталог</a></li>
+          <li><a href="<?php if(is_home()) echo '#clients'; else echo home_url() . '#clients';?>">Наши клиенты</a></li>
+          <li><a href="<?=get_page_link(60)?>">Каталог</a></li>
           <li><a class="lang_switcher" href="#">RU <img src="<?=get_template_directory_uri()?>/assets/img/lang_switcher.svg" alt=""></a></li>
-          <li><a class="nav_contacts" href="#">Контакты</a></li>
+          <li><a class="nav_contacts" href="<?php if(is_home()) echo '#contacts'; else echo home_url() . '#contacts';?>">Контакты</a></li>
         </ul>
       </nav>
       <div id="mobile_menu__btn" class="mobile_burger_wrapper">
@@ -41,15 +46,15 @@
     <div id="mobile_menu" class="hidden">
         <img class="mobile_menu__close_btn" src="<?=get_template_directory_uri()?>/assets/img/Close.svg" alt="">
         <div class="mobile_menu__wrapper">
-            <a class="mobile_logo_btn" href="index.html"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="Лого"></a>
+            <a class="mobile_logo_btn" href="<?=home_url()?>"><img src="<?=get_template_directory_uri()?>/assets/img/logo.png" alt="Лого"></a>
             <div class="mobile_nav">
                 <ul>
-                    <li><a class="nav_active" href="index.html">Главная</a></li>
-                    <li><a href="about.html">О компании</a></li>
-                    <li><a href="#advantages">Преимущества</a></li>
-                    <li><a href="#clients">Наши клиенты</a></li>
-                    <li><a href="category.html">Каталог</a></li>
-                    <li><a href="#">Контакты</a></li>
+                    <li><a class="nav_active" href="<?=home_url()?>">Главная</a></li>
+                    <li><a href="<?=get_page_link(75)?>">О компании</a></li>
+                    <li><a href="<?php if(is_home()) echo '#advantages'; else echo home_url() . '#advantages';?>">Преимущества</a></li>
+                    <li><a href="<?php if(is_home()) echo '#clients'; else echo home_url() . '#clients';?>">Наши клиенты</a></li>
+                    <li><a href="<?=get_page_link(60)?>">Каталог</a></li>
+                    <li><a href="<?php if(is_home()) echo '#contacts'; else echo home_url() . '#contacts';?>">Контакты</a></li>
                     <li>
                         <ul class="mobile_nav__lang_switcher">
                             <li><a class="lang_active" href="#">RU</a></li>
